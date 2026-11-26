@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payment | Winter Gala</title>
+
+    <link rel="stylesheet" href="payment.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="payment-container">
+
+    <div class="payment-left">
+
+        <h4>WINTER GALA</h4>
+
+        <h1>Secure Payment</h1>
+
+        <p>
+            Complete your reservation securely.
+            Your reservation will be manually verified after payment.
+            Your digital ticket will be issued once your payment has been approved.
+        </p >
+
+    </div>
+
+    <div class="payment-right">
+
+        <div class="payment-card">
+
+            <h2>Order Summary</h2>
+
+            <div class="customer-info">
+
+                <div class="row">
+                    <span>Name</span>
+                    <strong id="summaryName"></strong>
+                </div>
+
+                <div class="row">
+                    <span>Grade</span>
+                    <strong id="summaryGrade"></strong>
+                </div>
+
+                <div class="row">
+                    <span>Email</span>
+                    <strong id="summaryEmail"></strong>
+                </div>
+
+                <div class="row">
+                    <span>Phone</span>
+                    <strong id="summaryPhone"></strong>
+                </div>
+
+                <div class="divider"></div>
+
+            </div>
+
+            <div class="row">
+                <span>Winter Gala Ticket</span>
+                <strong>¥67.67</strong>
+            </div>
+
+            <div class="row">
+                <span>Quantity</span>
+                <strong>1</strong>
+            </div>
+
+            <div class="row">
+                <span>Service Fee</span>
+                <strong>Included</strong>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="row total">
+                <span>Total</span>
+                <strong>¥67.67</strong>
+            </div>
+
+             <div class="qr-section">
+
+                <div class="qr-box">
+                    < img src="images/payment-qr.png" alt="Payment QR">
+                </div>
+
+                <p class="qr-text">
+                    Scan with WeChat Pay
+                </p >
+
+                <div class="payment-badges">
+                    <span>🔒 Secure Payment</span>
+                    <span>✓ Manual Verification</span>
+                </div>
+
+            </div>
+
+            <div class="upload-section">
+
+                <h3>Upload Payment Screenshot</h3>
+
+                <p class="upload-note">
+                    Please upload a clear screenshot after completing your payment.
+                </p >
+
+                <label for="paymentProof" class="upload-box">
+
+                    <span class="upload-icon">📷</span>
+
+                    <span id="fileName">
+                        Click to choose an image
+                    </span>
+
+                    <input
+                        type="file"
+                        id="paymentProof"
+                        accept="image/*"
+                        hidden>
+
+                </label>
+
+            </div>
+
+            <button
+                class="pay-btn"
+                id="paymentCompleteBtn"
+                disabled>
+
+                Continue to Verification
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="payment.js"></script>
+
+</body>
+</html>           
