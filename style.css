@@ -795,3 +795,50 @@ section p{
 .medium:nth-of-type(2){
     transform:translateY(8px);
 }
+
+@media (max-width: 768px){
+
+    
+    html,
+    body{
+        overflow-x:hidden;
+    }
+
+    .hero{
+        padding:110px 20px 70px;
+    }
+
+    .hero h1{
+        font-size:42px;
+        line-height:1.1;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .buttons{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .buttons button{
+        width:100%;
+        max-width:300px;
+    }
+
+    nav ul{
+    gap:16px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    font-size:14px;
+}
+}
+
+
+
